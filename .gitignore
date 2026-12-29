@@ -1,0 +1,17 @@
+# NetBeans / Ant build outputs
+build/
+dist/
+nbproject/private/
+
+# Java compiled files & logs
+*.class
+*.jar
+*.war
+*.ear
+*.log
+hs_err_pid*
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+.env
